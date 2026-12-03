@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/e2engine/mcp/releases/download/v0.1.0/e2engine-mcp_Windows_x86_64.zip",
+            "bin": [
+                "e2engine-mcp_Windows_x86_64/e2engine-mcp.exe"
+            ],
+            "hash": "c6267e59ec5a0de3b256235c3ea843ad346174bad441fd028d1542ce303d3410"
+        },
+        "arm64": {
+            "url": "https://github.com/e2engine/mcp/releases/download/v0.1.0/e2engine-mcp_Windows_arm64.zip",
+            "bin": [
+                "e2engine-mcp_Windows_arm64/e2engine-mcp.exe"
+            ],
+            "hash": "46688406f68f382ee94c1e513803b516fcaffd2898e873677df27a74761071f8"
+        }
+    },
+    "homepage": "https://github.com/e2engine/mcp",
+    "license": "Apache-2.0",
+    "description": "Model Context Protocol server for E2Engine."
+}
