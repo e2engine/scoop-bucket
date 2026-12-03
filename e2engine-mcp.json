@@ -1,19 +1,19 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/e2engine/mcp/releases/download/v0.1.0/e2engine-mcp_Windows_x86_64.zip",
+            "url": "https://github.com/e2engine/mcp/releases/download/v0.1.1/e2engine-mcp_Windows_x86_64.zip",
             "bin": [
                 "e2engine-mcp_Windows_x86_64/e2engine-mcp.exe"
             ],
-            "hash": "c6267e59ec5a0de3b256235c3ea843ad346174bad441fd028d1542ce303d3410"
+            "hash": "c41c3f14908d80e268d9ef3425d2cbe4036d17ba8f3cdc3bde5d6e216cddf886"
         },
         "arm64": {
-            "url": "https://github.com/e2engine/mcp/releases/download/v0.1.0/e2engine-mcp_Windows_arm64.zip",
+            "url": "https://github.com/e2engine/mcp/releases/download/v0.1.1/e2engine-mcp_Windows_arm64.zip",
             "bin": [
                 "e2engine-mcp_Windows_arm64/e2engine-mcp.exe"
             ],
-            "hash": "46688406f68f382ee94c1e513803b516fcaffd2898e873677df27a74761071f8"
+            "hash": "7c0c5f9b0c7f5885f808652a818a39d94c7ae63ac1232ceab6cf8d84576ad977"
         }
     },
     "homepage": "https://github.com/e2engine/mcp",
