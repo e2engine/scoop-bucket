@@ -1,19 +1,19 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/e2engine/cli/releases/download/v0.3.0/e2engine_Windows_x86_64.zip",
+            "url": "https://github.com/e2engine/cli/releases/download/v0.3.1/e2engine_Windows_x86_64.zip",
             "bin": [
                 "e2engine_Windows_x86_64/e2engine.exe"
             ],
-            "hash": "18f94f80e82db67080b1a1b28bcf56a953798bda8a3a980c3bb08b67075227f8"
+            "hash": "e3f4e2713ede0215a8d65ff3543626931771c4fcd587c5812de12dd691a556dc"
         },
         "arm64": {
-            "url": "https://github.com/e2engine/cli/releases/download/v0.3.0/e2engine_Windows_arm64.zip",
+            "url": "https://github.com/e2engine/cli/releases/download/v0.3.1/e2engine_Windows_arm64.zip",
             "bin": [
                 "e2engine_Windows_arm64/e2engine.exe"
             ],
-            "hash": "87dea0954ab9597655b536e13b66e8e28bb15feac351c94195b4b5c354030f06"
+            "hash": "e8ebf608f1812650f2049d5f556e18f30f4e8c114fbdcd3dcbd1823833c2695d"
         }
     },
     "homepage": "https://github.com/e2engine/cli",
